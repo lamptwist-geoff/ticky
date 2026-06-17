@@ -1,0 +1,23 @@
+# Version control
+.git
+.gitignore
+
+# Python
+backend/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
